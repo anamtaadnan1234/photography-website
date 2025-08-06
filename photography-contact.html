@@ -1,0 +1,164 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photography website </title>
+   <style>
+        body{
+            background-image:url(about-background.jpeg);
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-size: cover; 
+            background-position:center;
+}
+nav {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color:black;
+            padding: 5x 5px;
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 50px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color:whitesmoke;
+            font-weight: bold;
+            transition: color 0.3s ease;
+   }
+
+        nav ul li a:hover {
+            color:brown;
+        }
+        .logo img {
+            width: 100px;  
+            height:100px;
+        }
+
+        .nav-icon {
+            color:crimson;
+            font-size: 1.5em;
+            margin-right: 10px;
+        }
+        .logo h1{
+            color:darkgray;
+            letter-spacing: 0px;
+            font-family:cursive;
+        }
+        .container {
+            max-width: 40%;
+            margin: 50px auto;
+            background-color:lightgray;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+            height: 600px;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color:black;
+        }
+        input, textarea, button {
+           width: 100%;
+            padding: 10px;
+            font-size: 16px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            box-sizing: border-box;
+        }
+        textarea {
+            resize: vertical;
+        }
+        button {
+            background-color:black;
+            color:white;
+            border:black;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color:grey;
+        }
+        .info{
+            text-align: right;
+            margin-top: 0px;
+            padding-top: 0px;
+        }
+        footer{
+            background-color:black;
+            text-align: center;
+            padding: 30px;
+            color: white;
+
+        }
+    
+    </style>
+   </head>
+   <body>
+
+    <header>
+    <nav>
+        <div class="logo">
+            <img src="logo.jpeg" alt="Bakery Logo"> 
+            <h1>Meerugraphy</h1>  
+        </div>
+<ul>
+<li><a href="c:\Users\Mr Laptop\Documents\dayan website project\index.html">Home</a></li>
+<li><a href="c:\Users\Mr Laptop\Documents\dayan website project\photography-about.html">About Us</a></li>
+<li><a href="c:\Users\Mr Laptop\Documents\dayan website project\photography-collections.html">Collections</a></li>
+<li><a href="c:\Users\Mr Laptop\Documents\dayan website project\photography-services.html">Services</a></li>
+<li><a href="c:\Users\Mr Laptop\Documents\dayan website project\photography-contact.html">contact</a></li> 
+</ul>       
+</nav>
+</header>
+   
+       <body>
+        <div class="container">
+        <div class ="contact-form">
+            <form action="/action_page.php"method="POST">
+                
+                <label for="fname">Name</label><br>
+                <input type="text" id="name" name="name" placeholder="enter your name"><br><br>
+                <label for="Email">Email</label><br>
+                <input type="email" id="email" name="email" placeholder="enter your email"><br><br>
+                <label for="Phone Number">Phone Number</label><br>
+                <input type="tel" id="phone" name="phone" placeholder="enter your phone number"><br><br>
+                <label for="instruction">Message</label><br><br>
+                <textarea id="instruction" name="instruction" rows="5" placeholder="Enter your message" required></textarea> <br><br>
+                <br>
+            </div>
+                <button type="submit">Submit</button>
+                <p>If you have any query ,so contact us on our number: 031111111111</p>
+        </form>
+        </div>
+        <footer>
+            <div class="footer-content">
+              <p>&copy; 2024 Meerugraphy All Rights Reserved.</p>
+             <br><br>
+              <div class="social-media">
+                <a href="https://facebook.com" target="_blank" style="color: crimson; margin: 0 10px;text-decoration: none;"><img src="facebook.jpg"  width="15" height="15">Facebook</a>
+                <a href="https://web.snapchat.com/?ref=homepage_auto_redirect" target="_blank" style="color: crimson; margin: 0 10px;text-decoration: none;"><img src="snapchat.png"  width="15" height="15">snapchat</a>
+                <a href="https://www.instagram.com/"  style="color:crimson; margin: 0 10px;text-decoration: none;"><img src="Instagram.png"  width="15" height="15">Instagram</a>
+          <a href="https://mail.google.com/mail/u/0/#inbox"style="color:crimson;margin:0 10px;text-decoration:none;"><img src="email icon.png"width="15"height="15">Email</a>
+        <div class="info">
+            <p> Email : malikanamta@gmail.com</p>
+            <p>phone : 031111111111</p>
+            <p>VISIT OUR STUDIO: Meerugraphy photography</p>
+            <p>Avalaible : Mon-Sat   10:AM TO 6:PM</p>
+        </div>   
+        </div>
+            </div>
+        </body>
+          </footer>
+          </html>
